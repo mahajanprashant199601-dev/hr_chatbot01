@@ -22,6 +22,7 @@ def simple_chunk_text(text, chunk_size=50, overlap_pct=0.1):
     Why chunking?
         - Controls context size for retrieval-augmented generation.
         - Too large: less precise, memory-heavy. Too small: more retrieval calls, less context per answer.
+        - Chunking is helpful for long documents, multi-document retrieval, and embedding-based search.
 
     Examples:
         >>> simple_chunk_text("This is a test " * 30, chunk_size=10, overlap_pct=0.2)
